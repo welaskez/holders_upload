@@ -1,0 +1,10 @@
+[project]
+name = "holders"
+version = "0.1.0"
+description = "Add your description here"
+requires-python = ">=3.13"
+dependencies = [
+    "openpyxl>=3.1.5",
+    "pandas>=2.3.2",
+    "pytonapi>=0.5.0",
+]
